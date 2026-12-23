@@ -1,5 +1,5 @@
 <div align="center"> <h1>Hi there 👋</h1> </div>
-My name is <b>Michael</b>, I am a senior CS student specialized in AI/ML <br>
+I am <b>Michael</b>, a CS & AI Graduate <br>
 I embrace continuous improvement, and comitted to deeply understand what i learn!
 
 ## Mindset
